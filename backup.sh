@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Example execution:
+#  ./backup.sh user@localhost:/home/user/important_files
+#  Default backup target location is ~/backup/it1510/
+
 readonly LOG_TAG="IT1510"
 BACKUP_LOG=""
 BACKUP_START=""
